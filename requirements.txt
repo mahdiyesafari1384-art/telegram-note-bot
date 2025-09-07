@@ -1,0 +1,5 @@
+python-telegram-bot==20.5
+Flask==2.2.5
+python-dotenv==1.0.0
+faster-whisper==0.7.0   # فقط اگر USE_OPENAI=false می‌خوای از این استفاده کنی
+openai==1.0.0           # فقط اگر USE_OPENAI=true و می‌خوای از OpenAI استفاده کنی
